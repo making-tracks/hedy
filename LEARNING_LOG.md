@@ -21,7 +21,7 @@ down the breadboard, I felt much more confident handling
 the equipment. A stable working platform makes a 
 difference.
 
-Initially, Kare could not see the RedBoard. The board 
+Initially, my MacBook could not see the RedBoard. The board 
 was receiving power, but the USB cable appeared to be 
 the problem. Finding another data cable resolved this 
 and I successfully established communication through 
